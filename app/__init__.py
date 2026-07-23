@@ -1,0 +1,1 @@
+"""MONK STORE Telegram shop."""
